@@ -15,3 +15,5 @@ Allow: /
 
 Sitemap: https://shegongkuapi.github.io/sgk-api-docs/sitemap.xml
 Sitemap: https://shegongkuapi.github.io/sgk-api-docs/sitemap.txt
+Sitemap: https://shegongkuapi.github.io/sgk-api-docs/atom.xml
+Sitemap: https://shegongkuapi.github.io/sgk-api-docs/rss.xml
